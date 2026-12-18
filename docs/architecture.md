@@ -1,0 +1,2 @@
+# Architecture
+The project is a static browser game using one HTML document, one CSS stylesheet, and a JavaScript game loop. Canvas rendering, player input, puzzle state, hazards, and level transitions are implemented in game.js. No external packages or assets are required.
