@@ -1,0 +1,2 @@
+# Known limitations
+The puzzle uses a fixed target-angle solution and simple circular collision checks. The charcoal drafts follow horizontal patrol paths. Audio and saved progress are not included in this release.
