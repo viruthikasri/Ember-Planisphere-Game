@@ -1,0 +1,2 @@
+# User interface
+The top bar contains the project title and restart button. The canvas shows the chamber and in-game status. A centered overlay presents the introduction, retry state, or completion message. The footer repeats keyboard controls.
