@@ -1,0 +1,2 @@
+# Physics notes
+Player motion uses normalized direction vectors and a fixed movement speed. The waterline advances over time. Charcoal drafts patrol horizontally and use circular proximity checks for collision.
