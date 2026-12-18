@@ -1,0 +1,2 @@
+# Rising water
+The second chamber's waterline rises over time. Activating the lower-left lever releases pressure and reduces the current water level. If the water becomes too high, the chamber is lost.
