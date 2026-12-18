@@ -1,0 +1,2 @@
+# Art direction
+Charcoal stone and deep indigo establish the forge. Copper frames and ember-orange highlights contrast with pale constellation stars. Teal is reserved for water and the activated portal.
