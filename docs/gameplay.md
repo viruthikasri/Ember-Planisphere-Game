@@ -1,0 +1,2 @@
+# Gameplay loop
+Explore the chamber, rotate each wheel to reveal its constellation, then walk to the portal. In the second chamber, monitor the water and avoid the moving charcoal drafts while using the pressure lever.
